@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "296909903366",
+    "project_id": "projectprofession-3b3f5",
+    "storage_bucket": "projectprofession-3b3f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:296909903366:android:4ee28f32a1bceb7e501587",
+        "android_client_info": {
+          "package_name": "com.example.project_profession"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQbHqlkkTMkpASB_j-wc0Whv5vwkHJ7dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

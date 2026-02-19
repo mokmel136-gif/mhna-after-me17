@@ -1,0 +1,207 @@
+/* Formal Service Management Design System */
+
+:root {
+    --formal-primary: #1e40af;
+    /* Navy/Deep Blue */
+    --formal-primary-hover: #1e3a8a;
+    --formal-bg: #f8fafc;
+    --formal-card-bg: #ffffff;
+    --formal-text: #0f172a;
+    /* Slate 900 */
+    --formal-text-muted: #475569;
+    /* Slate 600 */
+    --formal-border: #e2e8f0;
+    /* Slate 200 */
+    --formal-accent: #3b82f6;
+    /* Blue 500 */
+    --formal-success: #15803d;
+    /* Green 700 */
+    --formal-danger: #b91c1c;
+    /* Red 700 */
+}
+
+/* Base reset for formal look */
+body {
+    background-color: var(--formal-bg);
+    color: var(--formal-text);
+}
+
+/* Formal Header */
+.formal-page-header {
+    border-bottom: 2px solid var(--formal-border);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.formal-title {
+    font-size: 1.875rem;
+    font-weight: 800;
+    color: var(--formal-text);
+    margin: 0;
+    letter-spacing: -0.025em;
+}
+
+.formal-subtitle {
+    color: var(--formal-text-muted);
+    font-size: 1rem;
+    margin-top: 0.25rem;
+}
+
+/* Formal Table */
+.formal-table-container {
+    background: var(--formal-card-bg);
+    border: 1px solid var(--formal-border);
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.formal-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+.formal-table th {
+    background: #f1f5f9;
+    padding: 1rem 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    color: var(--formal-text-muted);
+    border-bottom: 2px solid var(--formal-border);
+}
+
+.formal-table td {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--formal-border);
+    vertical-align: middle;
+}
+
+.formal-table tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Formal Form */
+.formal-card {
+    background: var(--formal-card-bg);
+    border: 1px solid var(--formal-border);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.formal-section-header {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--formal-border);
+    color: var(--formal-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.formal-label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--formal-text);
+    margin-bottom: 0.5rem;
+}
+
+.formal-input,
+.formal-select,
+.formal-textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--formal-border);
+    border-radius: 0.375rem;
+    background: #ffffff;
+    font-size: 0.95rem;
+    transition: all 0.2s;
+}
+
+.formal-input:focus,
+.formal-select:focus,
+.formal-textarea:focus {
+    outline: none;
+    border-color: var(--formal-accent);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Formal Buttons */
+.btn-formal-primary {
+    background-color: var(--formal-primary);
+    color: #ffffff;
+    padding: 0.75rem 2rem;
+    border-radius: 0.375rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-formal-primary:hover {
+    background-color: var(--formal-primary-hover);
+}
+
+.btn-formal-outline {
+    background-color: transparent;
+    color: var(--formal-text-muted);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    font-weight: 600;
+    border: 1px solid var(--formal-border);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-formal-outline:hover {
+    background-color: #f1f5f9;
+    color: var(--formal-text);
+}
+
+/* Badges */
+.formal-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.badge-formal-blue {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.badge-formal-green {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-formal-gray {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+/* Breadcrumbs */
+.formal-breadcrumb {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--formal-text-muted);
+    margin-bottom: 1rem;
+}
+
+.formal-breadcrumb a {
+    color: var(--formal-primary);
+    text-decoration: none;
+    font-weight: 600;
+}

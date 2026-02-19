@@ -1,0 +1,119 @@
+{
+  "cart_items": [
+    {
+      "id": "1",
+      "title": "حذاء رياضي مريح للجري",
+      "price": 250.00,
+      "image": "assets/icons/shoe.png",
+      "quantity": 1
+    },
+    {
+      "id": "2",
+      "title": "ساعة يد أنيقة مقاومة للماء",
+      "price": 475.50,
+      "image": "assets/icons/watch.png",
+      "quantity": 1
+    },
+    {
+      "id": "3",
+      "title": "سماعات رأس لاسلكية",
+      "price": 150.00,
+      "image": "assets/icons/headphone.png",
+      "quantity": 2
+    }
+  ],
+  "addresses": [
+    {
+      "id": "1",
+      "title": "المنزل",
+      "fullAddress": "شارع الأمير سلطان, حي المحمدية, جدة",
+      "type": "home"
+    },
+    {
+      "id": "2",
+      "title": "العمل",
+      "fullAddress": "طريق الملك عبدالله, حي الواحة, الرياض",
+      "type": "work"
+    }
+  ],
+  "orders": [
+    {
+      "id": "12345",
+      "date": "٢٠ أكتوبر ٢٠٢٣",
+      "status": "جديد",
+      "total": 350.00,
+      "subtotal": 325.00,
+      "deliveryFee": 25.00,
+      "itemCount": 3,
+      "deliveryAddress": "شارع الملك فهد, جدة, المملكة العربية السعودية",
+      "products": [
+        {"title": "مصباح مكتبي ذكي", "price": 150.00},
+        {"title": "جهاز تحكم منزلي", "price": 175.00}
+      ]
+    },
+    {
+      "id": "12344",
+      "date": "١٥ أكتوبر ٢٠٢٣",
+      "status": "قيد التحضير",
+      "total": 250.00,
+      "subtotal": 225.00,
+      "deliveryFee": 25.00,
+      "itemCount": 2,
+      "deliveryAddress": "شارع الأمير سلطان, الرياض",
+      "products": [
+        {"title": "سماعات لاسلكية", "price": 225.00}
+      ]
+    },
+    {
+      "id": "12340",
+      "date": "١٠ أكتوبر ٢٠٢٣",
+      "status": "مكتمل",
+      "total": 475.00,
+      "subtotal": 450.00,
+      "deliveryFee": 25.00,
+      "itemCount": 4,
+      "deliveryAddress": "حي النزهة, جدة",
+      "products": [
+        {"title": "ساعة ذكية", "price": 450.00}
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1",
+      "title": "تم تحديث حالة طلبك #12345",
+      "message": "طلبك الآن في مرحلة التوصيل",
+      "type": "order",
+      "time": "منذ 5 دقائق",
+      "date": "اليوم",
+      "isRead": false
+    },
+    {
+      "id": "2",
+      "title": "عرض جديد من السباكة...",
+      "message": "لقد تلقيت عرض سعر جديد لخدمة السباكة.",
+      "type": "promo",
+      "time": "منذ ساعة",
+      "date": "اليوم",
+      "isRead": false
+    },
+    {
+      "id": "3",
+      "title": "خصم 20% على خدمات...",
+      "message": "استخدم الكود CLEAN20 للحصول على خصم.",
+      "type": "promo",
+      "time": "منذ 6 ساعات",
+      "date": "الأمس",
+      "isRead": true
+    },
+    {
+      "id": "4",
+      "title": "مرحباً بك في تطبيقنا!",
+      "message": "نحن سعداء بانضمامك. استكشف خدماتنا الآن!",
+      "type": "welcome",
+      "time": "منذ يومين",
+      "date": "الأمس",
+      "isRead": true
+    }
+  ]
+}
